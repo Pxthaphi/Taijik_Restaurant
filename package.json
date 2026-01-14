@@ -45,7 +45,7 @@
     "line-helper": "^0.1.11",
     "lottie-web": "^5.12.2",
     "lucide-react": "^0.437.0",
-    "next": "^14.2.12",
+    "next": "14.2.35",
     "next-themes": "^0.3.0",
     "preline": "^2.1.0",
     "qrcode.react": "^4.0.1",
